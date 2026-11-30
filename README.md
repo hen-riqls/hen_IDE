@@ -513,3 +513,12 @@ Editor_Terminal/
 <p align="center">
   Desenvolvido por <strong>HenriqLs</strong> com PySide6 e Python
 </p>
+
+<!-- HEN-RELEASE-LINKS:START -->
+### Downloads
+
+- [Página de Releases (Última Versão)](https://github.com/hen-riqls/hen_IDE/releases/latest)
+- [Baixar Executável (`henIDE.exe` — `v0.1.4`)](https://github.com/hen-riqls/hen_IDE/releases/download/v0.1.4/henIDE.exe)
+- [Código-fonte (`.zip` — `v0.1.4`)](https://github.com/hen-riqls/hen_IDE/archive/refs/tags/v0.1.4.zip)
+- [Código-fonte (`.tar.gz` — `v0.1.4`)](https://github.com/hen-riqls/hen_IDE/archive/refs/tags/v0.1.4.tar.gz)
+<!-- HEN-RELEASE-LINKS:END -->
